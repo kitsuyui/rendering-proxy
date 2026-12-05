@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-27T12:29:59.671Z",
+  "generated_at": "2026-12-05T09:06:23.728Z",
   "repository": "kitsuyui/rendering-proxy",
   "default_branch": "main",
   "publish_branch": "gh-build-size-assets",
   "event_name": "push",
-  "head_reference": "39ff8c42f064e610935fe359987465aac2925716",
+  "head_reference": "002cb896f245184290b4e3561d3aaf19383464b9",
   "files": [
     {
       "path": "dist/browser/index.d.mts",

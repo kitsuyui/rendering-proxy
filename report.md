@@ -1,8 +1,8 @@
 # gh-build-size report
 
 - Repository: **kitsuyui/rendering-proxy**
-- Head: `39ff8c42f064e610935fe359987465aac2925716`
-- Generated at: 2026-11-27T12:29:59.671Z
+- Head: `002cb896f245184290b4e3561d3aaf19383464b9`
+- Generated at: 2026-12-05T09:06:23.728Z
 
 | File | Raw | Gzip | Brotli |
 | --- | ---: | ---: | ---: |
